@@ -1,0 +1,18 @@
+# Xcode build products and user state
+build/
+DerivedData/
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Release artifacts (packaging/notarization output)
+dist/
+*.dSYM
+*.dSYM.zip
+
+# macOS
+.DS_Store
